@@ -172,4 +172,6 @@ To stop the automatic updates, delete the "Portfolio history" section from your 
 Something unclear, or a portfolio that missed the point? [Open an issue](https://github.com/husain-bolt/living-portfolio/issues).
 Please leave out private project details.
 
+Created by Husain, who set the idea, the format and the product decisions. Built with Claude Code.
+
 Free to use and change under the [MIT licence](LICENSE).
