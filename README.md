@@ -1,6 +1,6 @@
-<img src="assets/hero.svg" width="100%" alt="Living portfolio: your real work, written up as a portfolio that keeps growing.">
+<img src="assets/hero.jpg" width="100%" alt="Living Portfolio: your real work, written up as a portfolio that keeps growing. A folded paper portfolio for the example project Warung Order shows five sections: the problem, product principles, key decisions, how I work and product history.">
 
-# Living portfolio
+# Living Portfolio
 
 **A skill for AI coding tools that turns your project into a portfolio case study, then keeps it up to date as the product
 changes.**

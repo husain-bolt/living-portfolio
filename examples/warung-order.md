@@ -26,6 +26,12 @@ I watched three lunch services and interviewed people about how orders worked.
 - One person I interviewed could not read the handwriting.
 - Cooks had wet hands, so the screen needed big touch targets.
 
+## Product principles
+
+1. **New orders are hard to miss.** At the noon rush, a new order has to stand out.
+2. **Match how cooks cook.** The screen follows the work in the kitchen, so orders are grouped by dish.
+3. **Easy with wet hands.** Touch targets are big enough for a cook in the middle of a lunch service.
+
 ## Key decisions
 
 ### 1. Make new orders hard to miss
@@ -39,6 +45,13 @@ I watched three lunch services and interviewed people about how orders worked.
 **Insight.** Cooks cook by dish, not by table.
 
 **Decision.** In the third version, I grouped the cards by dish instead of by table.
+
+## How I work
+
+- **Watch first.** I observed three lunch services before designing the kitchen screen.
+- **Ask people.** Interviews brought up problems such as handwriting that one person could not read.
+- **Improve it, version by version.** The kitchen screen went through three versions in May, from a list to cards grouped
+  by dish.
 
 ## Product history
 
