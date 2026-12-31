@@ -115,6 +115,15 @@ important ones stand out.
 ## Questions
 
 <details>
+<summary><b>Do I need GitHub?</b></summary>
+
+No. The skill works on the files on your computer, so a project that was never uploaded works the same way. If it uses
+Git, even without GitHub, the portfolio can still grow with every commit. Without GitHub, keep a copy of your portfolio
+somewhere safe.
+
+</details>
+
+<details>
 <summary><b>What if my project has no Git history?</b></summary>
 
 It works from your documents and your answers. To add new work later, say "update my portfolio".
